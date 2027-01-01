@@ -74,7 +74,13 @@ body {
     border-radius: 50%;
     cursor: pointer;
     font-size: 24px;
-    padding: 15px;
+    width: 52px;
+    height: 52px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
     z-index: 10;
     transition: background-color 0.3s, transform 0.3s;
     transform: translateY(-50%);
@@ -94,8 +100,9 @@ body {
 
 @media (max-width: 890px) {
     .nav-button {
-        font-size: 22px;
-        padding: 11px;
+        font-size: 20px;
+        width: 44px;
+        height: 44px;
     }
 
     .navigation-button {
@@ -124,8 +131,9 @@ body {
     }
 
     .nav-button {
-        font-size: 14px;
-        padding: 7px;
+        font-size: 16px;
+        width: 36px;
+        height: 36px;
     }
 
 }
